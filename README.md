@@ -205,4 +205,4 @@ stub versions or `bridge exec`.
 
 ## License
 
-MIT
+Apache-2.0 — see [LICENSE](LICENSE).
