@@ -1,0 +1,35 @@
+[package]
+name = "bridge"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Bridgefs CLI: mount, status, cp, exec, route explain, shell-init, doctor"
+
+[[bin]]
+name = "bridge"
+path = "src/main.rs"
+
+[[bin]]
+name = "bridge-sh"
+path = "src/bin/bridge-sh.rs"
+
+[[bin]]
+name = "bridge-rg"
+path = "src/bin/bridge-rg.rs"
+
+[dependencies]
+anyhow.workspace = true
+blake3.workspace = true
+bridge-common = { path = "../bridge-common" }
+bridge-proto = { path = "../bridge-proto" }
+bridge-route = { path = "../bridge-route" }
+clap.workspace = true
+libc.workspace = true
+nix.workspace = true
+postcard.workspace = true
+serde.workspace = true
+signal-hook.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

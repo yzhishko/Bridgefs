@@ -1,0 +1,11 @@
+[package]
+name = "bridge-proto"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Wire protocol, framing and postcard codec for Bridgefs"
+
+[dependencies]
+serde.workspace = true
+postcard.workspace = true
+thiserror.workspace = true

@@ -1,0 +1,21 @@
+[package]
+name = "bridge-run"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Shebang interpreter named by every FUSE stub"
+
+[[bin]]
+name = "bridge-run"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+bridge-common = { path = "../bridge-common" }
+bridge-proto = { path = "../bridge-proto" }
+bridge-route = { path = "../bridge-route" }
+libc.workspace = true
+nix.workspace = true
+postcard.workspace = true
+serde.workspace = true
+signal-hook.workspace = true

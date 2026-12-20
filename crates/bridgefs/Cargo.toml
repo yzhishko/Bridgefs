@@ -1,0 +1,28 @@
+[package]
+name = "bridgefs"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Host daemon: FUSE mount, SSH transport and control socket"
+
+[[bin]]
+name = "bridgefs"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+blake3.workspace = true
+bridge-common = { path = "../bridge-common" }
+bridge-proto = { path = "../bridge-proto" }
+bridge-route = { path = "../bridge-route" }
+fuser.workspace = true
+libc.workspace = true
+nix.workspace = true
+postcard.workspace = true
+serde.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
